@@ -1,0 +1,23 @@
+# Credenciales — NUNCA subir a GitHub
+.env
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Archivos generados automáticamente por el script
+pisos_vistos.txt
+html_debug/
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Windows
+Thumbs.db
+desktop.ini
